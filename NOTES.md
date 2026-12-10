@@ -30,4 +30,10 @@ Quotable, original, no generic space poetry.
 - Kit folder NOT committed to the repo.
 
 ## Check
-- Local check: (finisher runs the kit check; transcripts_present fail is expected at builder stage)
+- Local check (kit CLI, 10 Des 12:58 WIB): 5 pass / 1 fail (transcripts_present —
+  wajar di tahap builder, finisher yang bundle) / 14 skip / 5 at-submission
+  (repo_public, repo_owner, repo_created_after_open, commit_in_repo,
+  duplicate_snapshot — semua terpenuhi: repo public, owner.json ada, dibuat
+  05:57:44Z setelah opensAt, commit ter-push).
+- repo_readme PASS (3 badge LIVE), license_osi PASS, entrypoint PASS.
+- TIDAK ADA check keamanan yang memblokir selama build.
